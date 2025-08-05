@@ -1,0 +1,19 @@
+# Buckzy API Configuration
+# Copy this file to .env and fill in your actual credentials
+
+# Required Credentials
+BUCKZY_CLIENT_ID=your_client_id_here
+BUCKZY_CLIENT_SECRET=your_client_secret_here
+
+# Optional Credentials  
+BUCKZY_API_KEY=your_api_key_here
+BUCKZY_USERNAME=your_username_here
+BUCKZY_PASSWORD=your_password_here
+
+# Buckzy Account Information
+BUCKZY_CREDITOR_REFERENCE_ID=your_creditor_reference_id
+BUCKZY_CREDITOR_ACCOUNT_REFERENCE_ID=your_creditor_account_reference_id
+
+# Environment Setting
+# Set to "false" for production environment
+BUCKZY_SANDBOX=true 
